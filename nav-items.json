@@ -1,0 +1,171 @@
+{
+  "navbar": {
+    "brand": {
+      "name": "Safal Digital",
+      "logo": "/logo.svg",
+      "href": "/"
+    },
+    "navigation": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "/",
+        "type": "link"
+      },
+      {
+        "id": "services",
+        "label": "Services",
+        "type": "dropdown",
+        "description": "Comprehensive cybersecurity solutions",
+        "columns": 2,
+        "items": [
+          {
+            "id": "cyber-maturity-assessment",
+            "title": "Cyber Maturity Assessment",
+            "description": "Evaluate your organization's cybersecurity posture",
+            "icon": "Shield",
+            "href": "/services/cyber-maturity-assessment",
+            "category": "assessment"
+          },
+          {
+            "id": "iso-readiness-review",
+            "title": "ISO 27001/02 Readiness Review",
+            "description": "Prepare for ISO certification compliance",
+            "icon": "FileCheck",
+            "href": "/services/iso-readiness-review",
+            "category": "compliance"
+          },
+          {
+            "id": "it-audits-reviews",
+            "title": "IT Audits and Cybersecurity Reviews",
+            "description": "Comprehensive security assessments and audits",
+            "icon": "Search",
+            "href": "/services/it-audits-reviews",
+            "category": "audit"
+          },
+          {
+            "id": "policy-procedures",
+            "title": "Policy and Procedures",
+            "description": "Develop comprehensive security policies",
+            "icon": "FileText",
+            "href": "/services/policy-procedures",
+            "category": "documentation"
+          },
+          {
+            "id": "third-party-risk",
+            "title": "Third-Party Cyber Risk Assessments",
+            "description": "Assess vendor and partner security risks",
+            "icon": "Users",
+            "href": "/services/third-party-risk",
+            "category": "risk-management"
+          },
+          {
+            "id": "security-training",
+            "title": "Security Awareness and Training",
+            "description": "Educate staff on cybersecurity best practices",
+            "icon": "GraduationCap",
+            "href": "/services/security-training",
+            "category": "training"
+          },
+          {
+            "id": "vulnerability-testing",
+            "title": "Vulnerability Assessment & Penetration Testing",
+            "description": "Identify and test security vulnerabilities",
+            "icon": "Bug",
+            "href": "/services/vulnerability-testing",
+            "category": "testing"
+          }
+        ]
+      },
+      {
+        "id": "about",
+        "label": "About Us",
+        "href": "/#",
+        "type": "link"
+      },
+      {
+        "id": "contact",
+        "label": "Contact Us",
+        "href": "#contact",
+        "type": "link"
+      }
+    ],
+    "cta": {
+      "primary": {
+        "label": "Book Demo",
+        "href": "/#demo",
+        "variant": "outline",
+        "icon": "Calendar"
+      }
+    },
+    "mobile": {
+      "enabled": true,
+      "hamburgerIcon": "Menu",
+      "closeIcon": "X"
+    },
+    "settings": {
+      "stickyHeader": true,
+      "transparentOnTop": true,
+      "backdropBlur": true,
+      "borderOnScroll": true,
+      "logoTransition": true,
+      "dropdownDelay": 200,
+      "mobileBreakpoint": "md"
+    },
+    "styles": {
+      "transparent": {
+        "background": "bg-transparent",
+        "textColor": "text-white",
+        "hoverColor": "hover:text-teal-200",
+        "border": "border-transparent"
+      },
+      "scrolled": {
+        "background": "bg-white/20 backdrop-blur-lg",
+        "textColor": "text-teal-800",
+        "hoverColor": "hover:text-teal-600",
+        "border": "border-b border-gray-200",
+        "shadow": "shadow-sm"
+      },
+      "dropdown": {
+        "transparent": {
+          "background": "bg-slate-800/95 backdrop-blur-sm",
+          "border": "border-teal-700/50",
+          "textColor": "text-white",
+          "hoverBackground": "hover:bg-teal-800/20",
+          "hoverTextColor": "hover:text-teal-300",
+          "descriptionColor": "text-teal-200"
+        },
+        "scrolled": {
+          "background": "bg-white",
+          "border": "border-gray-200",
+          "shadow": "shadow-lg",
+          "textColor": "text-gray-900",
+          "hoverBackground": "hover:bg-teal-50",
+          "hoverTextColor": "hover:text-teal-600",
+          "descriptionColor": "text-gray-600"
+        }
+      },
+      "cta": {
+        "transparent": {
+          "primary": "border-teal-300 text-white hover:bg-teal-700 bg-transparent hover:text-white"
+        },
+        "scrolled": {
+          "primary": "border-teal-600 text-teal-600 hover:bg-teal-50"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-12-19",
+    "description": "Navigation configuration for Safal Digital cybersecurity website",
+    "features": [
+      "Responsive design",
+      "Dropdown menus with icons",
+      "Sticky navigation",
+      "Transparent header with scroll effects",
+      "Mobile-friendly hamburger menu",
+      "Customizable styling themes"
+    ]
+  }
+}
